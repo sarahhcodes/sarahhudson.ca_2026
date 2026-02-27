@@ -1,13 +1,13 @@
 // random image generator
 
 let images = [
-    {src: 'img/oranges.jpg',
+    {src: '/img/oranges.jpg',
     alt: 'A watercolour and ink illustration of sliced oranges.',
     accent_colour: "#ee6020"},
-    {src:'img/bag.jpg',
+    {src:'/img/bag.jpg',
     alt: 'A watercolour and ink illustration of flowers coming out of a plastic bag.',
     accent_colour: "#de7097"},
-    {src:'img/holga.jpg',
+    {src:'/img/holga.jpg',
     alt: 'A marker and ink illustration of a Holga film camera.',
     accent_colour: "#757992"}];
 
