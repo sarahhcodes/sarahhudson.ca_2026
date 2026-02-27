@@ -1,0 +1,88 @@
+:root {
+    --accent-colour: orange;
+}
+
+body {
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+a:link {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+a:visited {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--accent-colour);
+    text-decoration: underline;
+}
+
+a:active {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+header {
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-size: 1.5em;
+    font-style: normal;
+    text-align: center;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+main {
+    flex: 1 1 auto;
+    padding: 0 50px 50px 50px;
+}
+
+#main_image > img {
+    width:100%;
+}
+
+#main_text {
+    padding: 25px;
+}
+
+@media screen and (width >= 600px) {
+    main {
+        display: flex;
+    }
+
+    #main_image {
+        flex: 1;
+    }
+
+    #main_text {
+        flex: 2;
+    }
+}
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+footer > ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+
+footer > ul > li {
+    padding: 10px;
+}
+
+path:hover {
+    fill: var(--accent-colour);
+}
