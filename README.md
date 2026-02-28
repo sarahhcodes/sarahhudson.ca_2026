@@ -1,8 +1,10 @@
-# sarahhudson.ca (2026 updates)
-Updates for my personal portfolio website in 2026
+# Portfolio Website
+This repo is for my new portfolio website, [sarahhudson.ca](http://sarahhudson.ca). The website will represent me as a multidisciplinary artist and creative developer, with subsections showing my independent filmmaking, commercial video, illustration, and development work.
 
-## Current Project
-- Landing page update
+I used [Eleventy](https://www.11ty.dev) to power this site.
 
-## Upcoming
-- Multi-page portfolio website with blog
+## To Do
+- More robust contact page
+- Add more images to random image selector
+- Content to all subsections
+- Blog?

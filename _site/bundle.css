@@ -1,0 +1,130 @@
+:root {
+    --accent-colour: orange; /* default value */
+    --hover-colour: #999;
+}
+
+body {
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+a:link {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+a:visited {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--hover-colour);
+    text-decoration: underline;
+}
+
+a:active {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+header {
+    margin: 0.5em;
+    padding-bottom: 2em;
+    text-align: center;
+}
+
+header > h1 {
+    font-family: "Walter Turncoat", monospace;
+    font-weight: 400;
+    font-size: 2.5em;
+    font-style: normal;
+    padding: 0;
+    margin: 0;
+}
+
+nav > ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    flex: 1 1 auto;
+    padding: 0 50px 50px 50px;
+}
+
+#main_image > img {
+    width:100%;
+}
+
+#main_text {
+    padding: 25px;
+}
+
+@media screen and (width >= 600px) {
+    main {
+        display: flex;
+    }
+
+    #main_image {
+        flex: 1;
+    }
+
+    #main_text {
+        flex: 2;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    nav ul {
+        display: flex;
+    }
+
+    nav > ul > li {
+        padding-right: 1em;
+    }
+}
+
+.contact_button {
+    background-color: var(--accent-colour);
+    padding: 10px;
+    color: #fff;
+    border: none;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.contact_button:hover {
+    background-color: var(--hover-colour);
+}
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+footer > ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+
+footer > ul > li {
+    padding: 10px;
+}
+
+path {
+    fill: var(--accent-colour);
+}
+
+path:hover {
+    fill: var(--hover-colour);
+}
