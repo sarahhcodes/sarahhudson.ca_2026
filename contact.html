@@ -4,7 +4,19 @@ layout: layout.html
 permalink: '/contact/index.html'
 eleventyNavigation:
     key: Contact
-    order: 4
+    order: 2
 ---
+<h2>Contact</h2>
 
-<script type="text/javascript" src="https://form.jotform.com/jsform/260566233359259"></script>
+<p>Are you interested in working together or have any questions?</p>
+<p>Feel free to reach out on social media (I suggest <a href="http://instagram.com/sarahhmakes">Instagram</a> or <a href="https://bsky.app/profile/sarahhudson.ca">Bluesky</a>) or send me a message using this form:</p>
+<form action="https://api.web3forms.com/submit" method="POST" id="contact">
+    <input type="hidden" name="access_key" value="da98d32e-b245-4654-82fd-3609288f9e65">
+    <label for="name">Name:</label>
+    <input type="text" name="name" required>
+    <label for="email">Email:</label>
+    <input type="email" name="email" required>
+    <label for="message">Message:</label>
+    <textarea name="message" required></textarea>
+    <button type="submit">Submit</button>
+  </form>

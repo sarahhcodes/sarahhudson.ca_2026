@@ -1,6 +1,9 @@
 :root {
     --accent-colour: orange; /* default value */
-    --hover-colour: #999;
+    color-scheme: light dark;
+    --text-colour: light-dark(#121212, #E0E0E0);
+    --background-colour: light-dark(#fff, #121212);
+    --hover-colour: light-dark(#999, #fff);
 }
 
 body {
@@ -8,7 +11,8 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background-color: #fff;
+    background-color: var(--background-colour);
+    color: var(--text-colour);
 }
 
 a:link {
@@ -46,63 +50,115 @@ header > h1 {
     margin: 0;
 }
 
-nav > ul {
+
+nav label {
+    background: url(/img/menu-open.png) no-repeat left center;
+    background-size: contain;
+    cursor: pointer;
+    margin-left: 45%;
+    margin-top: 10px;
+    padding: 10px 0 10px 50px;
+    text-indent: -9999px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.menu_content {
+    max-height: 0;
+    overflow: hidden;
+}
+
+.menu_content > ul {
     list-style-type: none;
-    padding: 0;
+    padding: 10px;
     margin: 0;
+    text-align: center;
+}
+
+input#menu {
+    display: none;
+}
+
+input#menu:checked ~ label {
+    background-image: url(/img/menu-close.png);
+}
+
+input#menu:checked ~ .menu_content  {
+    max-height: 100%;
 }
 
 main {
     flex: 1 1 auto;
-    padding: 0 50px 50px 50px;
+    padding: 0 10px 50px 10px;
+}
+
+#main_image {
+    text-align: center;
 }
 
 #main_image > img {
-    width:100%;
+    width:90%;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 15px;
 }
 
 #main_text {
-    padding: 25px;
+    padding: 25px 5px 25px 5px;
 }
 
-@media screen and (width >= 600px) {
+@media screen and (width >= 800px) {
     main {
         display: flex;
     }
 
+    .menu_content > ul {
+        text-align: right;
+    }
+    
     #main_image {
         flex: 1;
     }
 
     #main_text {
         flex: 2;
+        margin: 0;
+        padding: 0 50px 50px 50px;
     }
 
     header {
         display: flex;
         justify-content: space-between;
     }
-
-    nav ul {
-        display: flex;
-    }
-
-    nav > ul > li {
-        padding-right: 1em;
-    }
 }
 
-.contact_button {
+button, .contact {
     background-color: var(--accent-colour);
     padding: 10px;
-    color: #fff;
+    color: #121212;
     border: none;
     font-size: 1em;
     font-weight: bold;
 }
 
-.contact_button:hover {
+button:hover, .contact:hover {
     background-color: var(--hover-colour);
+}
+
+.contact:link {
+    color: #121212;
+}
+
+.contact:visited {
+    color: #121212;
+}
+
+.contact:hover {
+    color: #121212;
+}
+
+.contact:active {
+    color: #121212;
 }
 
 footer {
@@ -115,6 +171,8 @@ footer > ul {
     display: flex;
     list-style-type: none;
     justify-content: center;
+    text-align: center;
+    padding: 0;
 }
 
 footer > ul > li {
@@ -127,4 +185,22 @@ path {
 
 path:hover {
     fill: var(--hover-colour);
+}
+
+#contact > input, label, button, textarea {
+    display: block;
+}
+
+#contact > label {
+    padding-bottom: 5px;
+}
+
+#contact > input {
+    width: 20em;
+    margin-bottom: 15px;
+}
+
+#contact > textarea {
+    width: 80%;
+    margin-bottom: 15px;
 }

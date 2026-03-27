@@ -9,7 +9,7 @@ let images = [
     accent_colour: "#de7097"},
     {src:'/img/holga.jpg',
     alt: 'A marker and ink illustration of a Holga film camera.',
-    accent_colour: "#757992"}];
+    accent_colour: "#6C75CB"}];
 
 let select_images = Math.floor(Math.random() * images.length);
 
